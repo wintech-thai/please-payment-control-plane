@@ -2,4 +2,4 @@
 onix-api:
   pods:
     image:
-      tag: "develop-7e2cad2"
+      tag: "main-ee7baac"
