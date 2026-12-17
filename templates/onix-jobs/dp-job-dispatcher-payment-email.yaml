@@ -66,7 +66,7 @@ spec:
         command:
           - ruby
         args:
-          - /scripts/please-payment-email.send.rb
+          - /scripts/please-payment-email-send.rb
         image: "pjamenaja/onix-v2-jobs:{{ .Values.onixJobs.imageTag }}"
         imagePullPolicy: IfNotPresent
         name: job-dispatcher-payment-email
