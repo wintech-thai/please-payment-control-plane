@@ -2,4 +2,4 @@
 merchant:
   pods:
     image:
-      tag: "main-f5fe361"
+      tag: "main-f192809"
