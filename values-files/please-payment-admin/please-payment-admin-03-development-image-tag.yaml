@@ -2,4 +2,4 @@
 admin:
   pods:
     image:
-      tag: "develop-b990975"
+      tag: "develop-b50359d"
