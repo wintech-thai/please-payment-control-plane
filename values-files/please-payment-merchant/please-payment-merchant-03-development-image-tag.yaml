@@ -2,4 +2,4 @@
 merchant:
   pods:
     image:
-      tag: "develop-1c76563"
+      tag: "develop-ae9e39e"
