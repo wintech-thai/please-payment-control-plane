@@ -2,4 +2,4 @@
 admin:
   pods:
     image:
-      tag: "main-db50f82"
+      tag: "develop-89b03bb"
