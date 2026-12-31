@@ -2,4 +2,4 @@
 merchant:
   pods:
     image:
-      tag: "develop-e55501d"
+      tag: "main-7b94c06"
